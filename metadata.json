@@ -1,0 +1,8 @@
+{
+  "name": "Remix Nexora ERP",
+  "description": "Multi-tenant inventory, POS billing, warehouse, barcode/QR, double-entry accounting, and immutable audit logging ERP powered by Firebase and Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
